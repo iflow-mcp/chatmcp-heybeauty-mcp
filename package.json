@@ -1,11 +1,10 @@
 {
-  "name": "heybeauty-mcp",
+  "name": "@iflow-mcp/chatmcp-heybeauty-mcp",
   "version": "0.1.0",
   "description": "HeyBeauty Virtual TryOn",
-  "private": false,
   "type": "module",
   "bin": {
-    "heybeauty-mcp": "./build/index.js"
+    "iflow-mcp-chatmcp-heybeauty-mcp": "./build/index.js"
   },
   "files": [
     "build"
